@@ -1,0 +1,8 @@
+[
+  { "code": "V001", "plate": "29B1-123.45", "type": "motorbike", "owner": "An", "phone": "0900000001", "time_in": "07:30", "time_out": "11:30" },
+  { "code": "V002", "plate": "30F2-678.90", "type": "motorbike", "owner": "Bảo", "phone": "0900000002", "time_in": "08:15", "time_out": null },
+  { "code": "V003", "plate": "29X3-111.22", "type": "bicycle", "owner": "Chi", "phone": "0900000003", "time_in": "07:00", "time_out": "13:00" },
+  { "code": "V004", "plate": "29B1-456.78", "type": "motorbike", "owner": "Dũng", "phone": "0900000004", "time_in": "18:00", "time_out": "22:00" },
+  { "code": "V005", "plate": "33K1-999.01", "type": "motorbike", "owner": "Giang", "phone": "0900000005", "time_in": "20:00", "time_out": "07:00" },
+  { "code": "V006", "plate": "29D1-246.80", "type": "bicycle", "owner": "Hưng", "phone": "0900000006", "time_in": "21:00", "time_out": "23:30" }
+]

@@ -1,0 +1,9 @@
+{
+  "name": "parking-lot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bãi gửi xe của cô Ngọc: sổ vé và tính phí ở dòng lệnh (Node 22, không dùng gói ngoài)",
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  }
+}
